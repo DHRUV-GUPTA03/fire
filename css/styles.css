@@ -461,3 +461,14 @@ input[type=range]::-webkit-slider-thumb:hover {
 .video-16-9 {
   aspect-ratio: 16 / 9 !important;
 }
+
+/* Floating Social Bubbles */
+.social-bubble-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  box-shadow: 0 10px 25px -5px rgba(220, 39, 67, 0.45);
+}
+
+.social-bubble-instagram:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 14px 28px -5px rgba(220, 39, 67, 0.55);
+}
